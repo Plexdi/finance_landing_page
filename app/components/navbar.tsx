@@ -1,4 +1,5 @@
 export default function Navbar(){
+    //yes
     return(
         <div className={"w-full py-4 flex justify-between items-center"}>
             <div className={"text-xl"}>
